@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My SMS Gateway</title><link rel="stylesheet" href="style.css"></head>
+<body><main class="wrap">
+<header><div><p class="eyebrow">PRIVATE DEVICE NETWORK</p><h1>My SMS Gateway</h1><p class="muted">Manage incoming SMS from your authorized Android devices.</p></div><span id="status" class="pill">Not connected</span></header>
+<section id="login" class="panel"><h2>Admin Login</h2><input id="password" type="password" placeholder="Admin password"><button id="loginBtn">Sign in</button><p id="loginError" class="error"></p></section>
+<section id="app" hidden>
+<div class="stats"><article class="panel"><span class="muted">Connected devices</span><strong id="deviceCount">0</strong></article><article class="panel"><span class="muted">Selected device</span><strong id="selectedName">—</strong></article></div>
+<div class="layout"><aside class="panel"><div class="sectionhead"><h2>Devices</h2><button class="secondary" id="refresh">Refresh</button></div><div id="devices"></div></aside>
+<section class="panel"><div class="sectionhead"><div><h2>SMS Inbox</h2><p class="muted" id="deviceHint">Select a device to view its messages.</p></div></div><input id="search" placeholder="Search sender or message"><div id="messages" class="messages"></div></section></div>
+</section><footer>Private MVP · New incoming messages only · Keep your login secure</footer></main><script src="app.js"></script></body></html>
